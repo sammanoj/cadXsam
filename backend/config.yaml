@@ -1,0 +1,16 @@
+project_name: "cadXsam"
+host: "0.0.0.0"
+port: 8000
+debug: true
+
+# LLM Provider: ollama, openai, anthropic
+llm_provider: "ollama"
+
+ollama_base_url: "http://localhost:11434"
+ollama_model: "codellama"
+ollama_timeout: 60
+ollama_models_dir: "D:\\cadXsam\\ollama_models"
+
+cad_timeout: 30
+cad_workers: 2
+max_history: 50
